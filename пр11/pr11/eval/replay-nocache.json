@@ -1,0 +1,312 @@
+{
+  "args": {
+    "base": "http://127.0.0.1:8123",
+    "orders": 8,
+    "seed": 1,
+    "repeat": 0.5,
+    "client": "test-nocache",
+    "fresh": false,
+    "concurrency": 1,
+    "timeout": 30.0,
+    "out": "eval/replay-nocache.json",
+    "compare": null
+  },
+  "health": {
+    "gateway": {
+      "provider": "mock",
+      "fallback": "none",
+      "model": "gemini-3.8-flash",
+      "timeout": 20.0,
+      "idle_timeout": 8.0,
+      "total_timeout": 45.0,
+      "max_attempts": 3,
+      "max_concurrent": 2
+    },
+    "limits": {
+      "per_minute": 100
+    },
+    "cache": {
+      "enabled": false,
+      "ttl_seconds": 3600.0,
+      "max_entries": 500,
+      "file": "state/cache.json"
+    },
+    "budget": {
+      "daily_usd": 1.0,
+      "warn_at": 0.8,
+      "file": "state/budget.json"
+    },
+    "prompt_version": "drafts-v1",
+    "log_file": "logs/app.jsonl"
+  },
+  "sequence": [
+    "d03",
+    "d02",
+    "d02",
+    "d08",
+    "d04",
+    "d03",
+    "d07",
+    "d02"
+  ],
+  "rows": [
+    {
+      "draft_id": "7275a892",
+      "request_id": "d36917742dc0",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d03. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 155,
+        "completion_tokens": 37,
+        "total_tokens": 192
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8837389999534935
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:12:55",
+      "updated_at": "2026-12-02T17:12:56",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000139,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.029916699975729
+    },
+    {
+      "draft_id": "efb4ef73",
+      "request_id": "2fa722b45e6c",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d02. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 153,
+        "completion_tokens": 37,
+        "total_tokens": 190
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8841455000219867
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:12:56",
+      "updated_at": "2026-12-02T17:12:57",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000138,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.0562944000121206
+    },
+    {
+      "draft_id": "5fe189d7",
+      "request_id": "cb78e76e7b46",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d02. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 153,
+        "completion_tokens": 37,
+        "total_tokens": 190
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8844111999496818
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:12:57",
+      "updated_at": "2026-12-02T17:12:58",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000138,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.0140173999825493
+    },
+    {
+      "draft_id": "3ccccca1",
+      "request_id": "24c7af14ff4e",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d08. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 147,
+        "completion_tokens": 37,
+        "total_tokens": 184
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8829511000076309
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:12:58",
+      "updated_at": "2026-12-02T17:12:59",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000137,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.079091600026004
+    },
+    {
+      "draft_id": "839e1a5e",
+      "request_id": "a93430c519e1",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d04. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 37,
+        "total_tokens": 238
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8847112999064848
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:12:59",
+      "updated_at": "2026-12-02T17:13:00",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000153,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.0381407000822946
+    },
+    {
+      "draft_id": "81d2fd2a",
+      "request_id": "79bc9e44cd3e",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d03. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 155,
+        "completion_tokens": 37,
+        "total_tokens": 192
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.88405590003822
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:13:00",
+      "updated_at": "2026-12-02T17:13:01",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000139,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.0333533000666648
+    },
+    {
+      "draft_id": "ac5766e9",
+      "request_id": "7289d391ac5f",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d07. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 140,
+        "completion_tokens": 37,
+        "total_tokens": 177
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8837222000584006
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:13:01",
+      "updated_at": "2026-12-02T17:13:02",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000134,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.0324694000883028
+    },
+    {
+      "draft_id": "e4bfcdc9",
+      "request_id": "d0a30c2a281a",
+      "client": "test-nocache",
+      "status": "done",
+      "text": "Добрий день! Наша команда підготувала для вас відповідь за встановленими фактами. Звернення має позначку d02. З повагою, служба підтримки «Сузірʼя».",
+      "attempts": 1,
+      "provider": "mock",
+      "model": "mock-1",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "prompt_tokens": 153,
+        "completion_tokens": 37,
+        "total_tokens": 190
+      },
+      "elapsed": {
+        "first_token": 0.641,
+        "total": 0.8842290000757203
+      },
+      "warnings": [],
+      "created_at": "2026-12-02T17:13:02",
+      "updated_at": "2026-12-02T17:13:03",
+      "events": 11,
+      "cached": false,
+      "cost": 0.000138,
+      "cost_estimated": false,
+      "fresh": false,
+      "wall": 1.0366511000320315
+    }
+  ],
+  "summary": {
+    "orders": 8,
+    "statuses": {
+      "done": 8
+    },
+    "cached_hits": 0,
+    "provider_attempts": 8,
+    "fallbacks": 0,
+    "tokens_in": 1257,
+    "tokens_out": 296,
+    "cost_total": 0.001116,
+    "cost_known_for": 8,
+    "wall_p50": 1.0366511000320315,
+    "wall_p95": 1.079091600026004,
+    "first_token_p50": 0.641,
+    "first_token_p95": 0.641,
+    "wall_total": 8.31997870001942
+  }
+}
