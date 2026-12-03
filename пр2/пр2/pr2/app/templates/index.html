@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vision Lab — локальна детекція</title>
+  <style>
+    :root { --bg:#f4f7fb; --panel:#fff; --ink:#172033; --muted:#68738a; --line:#dde4ef; --brand:#275dff; --brand-dark:#173daa; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(circle at 85% 10%,#dce7ff 0,transparent 28rem),var(--bg); font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    .shell { width:min(1180px,calc(100% - 32px)); margin:auto; padding:32px 0 48px; }
+    header { display:flex; align-items:center; justify-content:space-between; margin-bottom:24px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; }
+    .mark { width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:white;background:var(--brand);box-shadow:0 8px 22px #275dff40; }
+    .status { display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px; }
+    .status::before { content:""; width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e20; }
+    .hero { display:grid; grid-template-columns:390px 1fr; gap:20px; }
+    .card { background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(37,55,89,.08); }
+    .controls { padding:20px; }
+    h1 { font-size:25px;line-height:1.15;margin:0 0 6px; }
+    .subtitle { color:var(--muted);margin:0 0 18px;font-size:14px; }
+    .drop { position:relative;display:grid;place-items:center;min-height:190px;padding:18px;border:1.5px dashed #bdc8dc;border-radius:14px;text-align:center;cursor:pointer;background:#f9fbff;overflow:hidden; }
+    .drop.dragging { border-color:var(--brand);background:#eef3ff; }
+    .drop input { position:absolute;inset:0;opacity:0;cursor:pointer; }
+    .drop-icon { width:46px;height:46px;border-radius:14px;background:#e8eeff;color:var(--brand);display:grid;place-items:center;font-size:23px;margin-bottom:8px; }
+    .drop strong { display:block; }
+    .drop small { color:var(--muted); }
+    .range-row { display:flex;align-items:center;justify-content:space-between;margin:16px 0 8px;font-size:14px;font-weight:700; }
+    .range-row output { color:var(--brand);background:#edf2ff;padding:3px 8px;border-radius:999px; }
+    input[type=range] { width:100%;accent-color:var(--brand); }
+    button { width:100%;border:0;border-radius:12px;padding:13px 16px;margin-top:16px;background:var(--brand);color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 18px #275dff32; }
+    button:hover { background:var(--brand-dark); }
+    button:disabled { opacity:.55;cursor:wait; }
+    .workspace { min-height:420px;padding:18px; }
+    .canvas-wrap { position:relative;display:grid;place-items:center;min-height:384px;border-radius:12px;background:#eef2f7;overflow:hidden; }
+    .canvas-wrap.has-image { background:#111827; }
+    #preview { display:block;max-width:100%;max-height:520px;border-radius:8px; }
+    .overlay { position:absolute;pointer-events:none;border:2px solid #50e3c2;box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+    .overlay span { position:absolute;left:-2px;top:-24px;padding:3px 7px;border-radius:5px 5px 5px 0;background:#50e3c2;color:#10251e;font-size:11px;font-weight:800;white-space:nowrap; }
+    .empty-state { color:var(--muted);text-align:center; }
+    .empty-state .large { font-size:44px;opacity:.35; }
+    .stats { display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px; }
+    .stat { padding:14px;border:1px solid var(--line);border-radius:12px;background:white; }
+    .stat span { display:block;color:var(--muted);font-size:12px; }
+    .stat strong { font-size:20px; }
+    .results { grid-column:1/-1;margin-top:20px;padding:16px 20px; }
+    .results-head { display:flex;justify-content:space-between;align-items:center;margin-bottom:10px; }
+    .results-head h2 { margin:0;font-size:17px; }
+    table { width:100%;border-collapse:collapse; }
+    th { color:var(--muted);font-size:11px;text-transform:uppercase;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line); }
+    td { padding:11px 10px;border-bottom:1px solid #edf0f5;font-size:14px; }
+    tbody tr:last-child td { border-bottom:0; }
+    .class-name { font-weight:800; }
+    .confidence { display:inline-block;min-width:58px;text-align:center;border-radius:999px;padding:3px 8px;background:#edf5ff;color:#1d55bd;font-weight:800; }
+    .error { color:#b42318;background:#fff1f1;border:1px solid #ffd2d2;border-radius:10px;padding:12px;margin-top:12px; }
+    [hidden] { display:none !important; }
+    .loading { animation:pulse 1s infinite alternate; } @keyframes pulse { from{opacity:.55} to{opacity:1} }
+    @media(max-width:800px){ .hero{grid-template-columns:1fr}.workspace{min-height:340px}.canvas-wrap{min-height:300px}.shell{width:min(100% - 20px,1180px)} }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand"><div class="mark">⌖</div> Vision Lab</div>
+      <div class="status">Модель працює локально</div>
+    </header>
+
+    <main class="hero">
+      <section class="card controls">
+        <h1>Знайти об’єкти</h1>
+        <p class="subtitle">YOLOv8n · автоматична класифікація</p>
+        <form id="detect-form">
+          <label class="drop" id="drop">
+            <input id="image" type="file" accept="image/jpeg,image/png,image/webp,image/bmp" required>
+            <span><span class="drop-icon">↑</span><strong id="file-name">Обрати зображення</strong><small>JPEG, PNG, WebP · до 10 МБ</small></span>
+          </label>
+          <div class="range-row"><label for="confidence">Поріг впевненості</label><output id="confidence-output">25%</output></div>
+          <input id="confidence" type="range" min="0" max="1" step="0.05" value="0.25">
+          <button id="submit" type="submit">Запустити детекцію</button>
+          <div id="error" class="error" hidden></div>
+        </form>
+      </section>
+
+      <section class="card workspace">
+        <div class="canvas-wrap" id="canvas-wrap">
+          <div class="empty-state" id="empty-state"><div class="large">▧</div><strong>Попередній перегляд з’явиться тут</strong></div>
+          <img id="preview" alt="Попередній перегляд" hidden>
+          <div id="overlay-layer"></div>
+        </div>
+      </section>
+
+      <section class="card results" id="results-card" hidden>
+        <div class="results-head"><h2>Результати</h2><span id="result-count"></span></div>
+        <div id="table-wrap"></div>
+      </section>
+
+      <section class="stats" id="stats" hidden style="grid-column:1/-1">
+        <div class="stat"><span>Знайдено об’єктів</span><strong id="count">0</strong></div>
+        <div class="stat"><span>Час inference</span><strong id="time">—</strong></div>
+        <div class="stat"><span>Розмір зображення</span><strong id="size">—</strong></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const form = document.getElementById('detect-form');
+    const imageInput = document.getElementById('image');
+    const confidence = document.getElementById('confidence');
+    const confidenceOutput = document.getElementById('confidence-output');
+    const submit = document.getElementById('submit');
+    const preview = document.getElementById('preview');
+    const empty = document.getElementById('empty-state');
+    const canvasWrap = document.getElementById('canvas-wrap');
+    const overlayLayer = document.getElementById('overlay-layer');
+    const errorBox = document.getElementById('error');
+
+    confidence.addEventListener('input', () => confidenceOutput.value = Math.round(confidence.value * 100) + '%');
+
+    function showFile(file) {
+      if (!file) return;
+      document.getElementById('file-name').textContent = file.name;
+      preview.src = URL.createObjectURL(file);
+      preview.hidden = false;
+      empty.hidden = true;
+      canvasWrap.classList.add('has-image');
+      overlayLayer.innerHTML = '';
+    }
+
+    imageInput.addEventListener('change', () => showFile(imageInput.files[0]));
+    const drop = document.getElementById('drop');
+    ['dragenter','dragover'].forEach(name => drop.addEventListener(name, event => { event.preventDefault(); drop.classList.add('dragging'); }));
+    ['dragleave','drop'].forEach(name => drop.addEventListener(name, event => { event.preventDefault(); drop.classList.remove('dragging'); }));
+    drop.addEventListener('drop', event => {
+      const file = event.dataTransfer.files[0];
+      if (!file) return;
+      const transfer = new DataTransfer();
+      transfer.items.add(file);
+      imageInput.files = transfer.files;
+      showFile(file);
+    });
+
+    function drawBoxes(objects) {
+      overlayLayer.innerHTML = '';
+      const scaleX = preview.offsetWidth / preview.naturalWidth;
+      const scaleY = preview.offsetHeight / preview.naturalHeight;
+      const offsetX = preview.offsetLeft;
+      const offsetY = preview.offsetTop;
+      for (const item of objects) {
+        const [x1,y1,x2,y2] = item.box;
+        const box = document.createElement('div');
+        box.className = 'overlay';
+        box.style.left = (offsetX + x1 * scaleX) + 'px';
+        box.style.top = (offsetY + y1 * scaleY) + 'px';
+        box.style.width = Math.max(0,(x2-x1)*scaleX) + 'px';
+        box.style.height = Math.max(0,(y2-y1)*scaleY) + 'px';
+        box.innerHTML = '<span>' + escapeHtml(item.class) + ' · ' + Math.round(item.confidence*100) + '%</span>';
+        overlayLayer.appendChild(box);
+      }
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
+    }
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      const file = imageInput.files[0];
+      if (!file) return;
+      submit.disabled = true;
+      submit.classList.add('loading');
+      submit.textContent = 'Аналізуємо зображення…';
+      errorBox.hidden = true;
+      const data = new FormData();
+      data.append('image', file);
+      try {
+        const response = await fetch('/api/detect?confidence=' + confidence.value, {method:'POST',body:data});
+        const payload = await response.json();
+        if (!response.ok) throw new Error(payload.detail || 'Помилка сервера');
+        document.getElementById('stats').hidden = false;
+        document.getElementById('results-card').hidden = false;
+        document.getElementById('count').textContent = payload.count;
+        document.getElementById('time').textContent = payload.inference_time_ms + ' мс';
+        document.getElementById('size').textContent = payload.image_width + ' × ' + payload.image_height;
+        document.getElementById('result-count').textContent = payload.count + ' знайдено';
+        document.getElementById('table-wrap').innerHTML = payload.objects.length
+          ? '<table><thead><tr><th>Клас</th><th>Впевненість</th><th>Рамка [x1, y1, x2, y2]</th></tr></thead><tbody>' + payload.objects.map(item => '<tr><td class="class-name">' + escapeHtml(item.class) + '</td><td><span class="confidence">' + Math.round(item.confidence*100) + '%</span></td><td>' + item.box.map(v => v.toFixed(2)).join(', ') + '</td></tr>').join('') + '</tbody></table>'
+          : '<p style="color:#68738a">Об’єктів вище вибраного порогу не знайдено.</p>';
+        preview.onload = () => drawBoxes(payload.objects);
+        if (preview.complete) drawBoxes(payload.objects);
+      } catch (error) {
+        errorBox.textContent = error.message;
+        errorBox.hidden = false;
+      } finally {
+        submit.disabled = false;
+        submit.classList.remove('loading');
+        submit.textContent = 'Запустити детекцію';
+      }
+    });
+  </script>
+</body>
+</html>

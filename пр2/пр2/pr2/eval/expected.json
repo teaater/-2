@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "images/street-original.jpg",
+      "expected": ["person", "person", "person", "person", "bus"],
+      "note": "Оригінальний кадр: автобус і кілька людей; перевіряє базову якість."
+    },
+    {
+      "file": "images/street-small.jpg",
+      "expected": ["person", "person", "person", "person", "bus"],
+      "note": "Зменшений кадр: дрібні люди можуть бути пропущені."
+    },
+    {
+      "file": "images/street-dark.jpg",
+      "expected": ["person", "person", "person", "person", "bus"],
+      "note": "Затемнений кадр: перевіряє вплив освітлення на confidence."
+    },
+    {
+      "file": "images/street-blur.jpg",
+      "expected": ["person", "person", "person", "person", "bus"],
+      "note": "Розмитий кадр: очікуються пропуски або нижчі confidence."
+    },
+    {
+      "file": "images/street-crop.jpg",
+      "expected": ["person", "person", "person", "person", "bus"],
+      "note": "Обрізаний кадр: перевіряє частково видимі об'єкти й рамки."
+    }
+  ],
+  "analysis": "Порівнюйте результати для confidence 0.25 і 0.50. Фіксуйте пропуски, хибні спрацювання, неправильні класи та дублікати."
+}
