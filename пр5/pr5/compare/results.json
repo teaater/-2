@@ -1,0 +1,2105 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "top_k": 5,
+  "chunk_overlap": 100,
+  "timing_note": "Semantic timing includes query embedding; keyword timing includes tokenization and BM25 scoring.",
+  "runs": [
+    {
+      "chunk_size": 600,
+      "chunks": 129,
+      "methods": {
+        "semantic": {
+          "hit_at_1": 0.7142857142857143,
+          "hit_at_3": 1.0,
+          "queries": [
+            {
+              "type": "exact SKU",
+              "query": "OR-X2-BLK",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8337920308113098,
+              "expected_score": 0.8337920308113098,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.020150199998170137,
+              "top_results": [
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8337920308113098
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8230551481246948
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8172851800918579
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8142824769020081
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8103922605514526
+                }
+              ]
+            },
+            {
+              "type": "error code",
+              "query": "Що означає помилка E3?",
+              "expected_document": "інструкція-робот-пилосос-сіріус-r10.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8260541558265686,
+              "expected_score": 0.8260541558265686,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01990549999754876,
+              "top_results": [
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 0.8260541558265686
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 0.8150185346603394
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 0.8139487504959106
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 0.8135737180709839
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8046073913574219
+                }
+              ]
+            },
+            {
+              "type": "synonym",
+              "query": "Як отримати гроші назад за покупку?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8642044067382812,
+              "expected_score": 0.8642044067382812,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.019673099974170327,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8642044067382812
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.8553668260574341
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8509213924407959
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.8505839109420776
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8388756513595581
+                }
+              ]
+            },
+            {
+              "type": "morphology",
+              "query": "Хочу повернути навушники належної якості",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8790206909179688,
+              "expected_score": 0.8790206909179688,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.019108900101855397,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8790206909179688
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8580487966537476
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.853337287902832
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8487130403518677
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8476513028144836
+                }
+              ]
+            },
+            {
+              "type": "paraphrase",
+              "query": "Годинник швидко сідає, як продовжити роботу без підзарядки?",
+              "expected_document": "інструкція-смарт-годинник-вега-s.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8508774042129517,
+              "expected_score": 0.8508774042129517,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.021728400024585426,
+              "top_results": [
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8508774042129517
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8501753807067871
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8391727209091187
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8338704109191895
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8325474262237549
+                }
+              ]
+            },
+            {
+              "type": "cross-language",
+              "query": "How can I get a refund for my purchase?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8267197608947754,
+              "expected_score": 0.8267197608947754,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01820490008685738,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8267197608947754
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.8133140802383423
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.799046516418457
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 0.7980830669403076
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.797640323638916
+                }
+              ]
+            },
+            {
+              "type": "typo",
+              "query": "навушнки не заряджаютьсяя",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8552689552307129,
+              "expected_score": 0.8552689552307129,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.021008000010624528,
+              "top_results": [
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8552689552307129
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8447270393371582
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8396141529083252
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.83177250623703
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.831317663192749
+                }
+              ]
+            },
+            {
+              "type": "current vs archive",
+              "query": "Від якої суми доставка у відділення безкоштовна?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 0.8813694715499878,
+              "expected_score": 0.8744736909866333,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.01767829991877079,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.8813694715499878
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8744736909866333
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 0.85950767993927
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.85532546043396
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.8466963768005371
+                }
+              ]
+            },
+            {
+              "type": "internal knowledge",
+              "query": "Скільки бонусів оператор може нарахувати як вибачення?",
+              "expected_document": "внутрішня-інструкція-оператора.md",
+              "filters": {},
+              "expected_position": 3,
+              "top_score": 0.853001058101654,
+              "expected_score": 0.8456687927246094,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "програма-лояльності-зірки.md"
+              ],
+              "elapsed_seconds": 0.02024900005199015,
+              "top_results": [
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 0.853001058101654
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 0.8460689783096313
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8456687927246094
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8393149971961975
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 0.8392550945281982
+                }
+              ]
+            },
+            {
+              "type": "product filter",
+              "query": "Як повернути роутер до заводських налаштувань?",
+              "expected_document": "інструкція-роутер-альтаїр-ax3.md",
+              "filters": {
+                "product": "Альтаїр AX3"
+              },
+              "expected_position": 1,
+              "top_score": 0.8797084093093872,
+              "expected_score": 0.8797084093093872,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.02116030000615865,
+              "top_results": [
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8797084093093872
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8387200236320496
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8360004425048828
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8335734605789185
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8310946226119995
+                }
+              ]
+            },
+            {
+              "type": "long question",
+              "query": "Замовив годинник у пʼятницю о пʼятій вечора, коли його відправлять і чи буде доставка безкоштовною, якщо він коштує 2300?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 0.87107253074646,
+              "expected_score": 0.8567714691162109,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.024296500021591783,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.87107253074646
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8567714691162109
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8554643988609314
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.853777289390564
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 0.8537731170654297
+                }
+              ]
+            },
+            {
+              "type": "out of collection",
+              "query": "Чи можна оформити кредит на автомобіль?",
+              "expected_document": "",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 0.8027860522270203,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.017381899990141392,
+              "top_results": [
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.8027860522270203
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7972007989883423
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7927259206771851
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7923827767372131
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 0.7908160090446472
+                }
+              ]
+            },
+            {
+              "type": "late order",
+              "query": "Якщо оформити замовлення після 16:00 у робочий день, коли його передадуть перевізнику?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 0.8932070732116699,
+              "expected_score": 0.8886443376541138,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.02170260006096214,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.8932070732116699
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8886443376541138
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 0.8704310655593872
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.8695331811904907
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8622345924377441
+                }
+              ]
+            },
+            {
+              "type": "warranty",
+              "query": "Скільки триває гарантія на товар?",
+              "expected_document": "гарантія-загальні-умови.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.883142352104187,
+              "expected_score": 0.883142352104187,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01759079995099455,
+              "top_results": [
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.883142352104187
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8820972442626953
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8605492115020752
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8596810698509216
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.856019914150238
+                }
+              ]
+            },
+            {
+              "type": "service directory",
+              "query": "Де знайти сервісний центр у Львові?",
+              "expected_document": "сервісні-центри.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8735590577125549,
+              "expected_score": 0.8735590577125549,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.017384500009939075,
+              "top_results": [
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8735590577125549
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8623635768890381
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8575038909912109
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8490986227989197
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8352806568145752
+                }
+              ]
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_1": 0.5714285714285714,
+          "hit_at_3": 0.7142857142857143,
+          "queries": [
+            {
+              "type": "exact SKU",
+              "query": "OR-X2-BLK",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 4.815838214423152,
+              "expected_score": 4.815838214423152,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 8.760008495301008e-05,
+              "top_results": [
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 4.815838214423152
+                }
+              ]
+            },
+            {
+              "type": "error code",
+              "query": "Що означає помилка E3?",
+              "expected_document": "інструкція-робот-пилосос-сіріус-r10.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 5.877414228083107,
+              "expected_score": 5.877414228083107,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00012179999612271786,
+              "top_results": [
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 5.877414228083107
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 3.2840589212088274
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 3.1006961342258332
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 2.8078680338861015
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 2.6961690519658768
+                }
+              ]
+            },
+            {
+              "type": "synonym",
+              "query": "Як отримати гроші назад за покупку?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 6.386341496093536,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0001479999627918005,
+              "top_results": [
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 6.386341496093536
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 6.267421112675971
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 4.875699761628461
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 4.870760497051351
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 3.9311668574845426
+                }
+              ]
+            },
+            {
+              "type": "morphology",
+              "query": "Хочу повернути навушники належної якості",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 12.71885252276706,
+              "expected_score": 12.71885252276706,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0001078000059351325,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 12.71885252276706
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 6.71183264227613
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 6.65418832219445
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 5.704276694812647
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 3.9035371819367977
+                }
+              ]
+            },
+            {
+              "type": "paraphrase",
+              "query": "Годинник швидко сідає, як продовжити роботу без підзарядки?",
+              "expected_document": "інструкція-смарт-годинник-вега-s.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 8.397768849789161,
+              "expected_score": 8.397768849789161,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0001455999445170164,
+              "top_results": [
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 8.397768849789161
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 7.4767929444714385
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 6.833810108522556
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 5.084072280570665
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 4.09287027927049
+                }
+              ]
+            },
+            {
+              "type": "cross-language",
+              "query": "How can I get a refund for my purchase?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": null,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00024560000747442245,
+              "top_results": []
+            },
+            {
+              "type": "typo",
+              "query": "навушнки не заряджаютьсяя",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 1.7214203691419765,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00023020000662654638,
+              "top_results": [
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 1.7214203691419765
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 1.6110319980620862
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 1.5892096885725893
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 1.571270554000287
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 1.5427140730949562
+                }
+              ]
+            },
+            {
+              "type": "current vs archive",
+              "query": "Від якої суми доставка у відділення безкоштовна?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 16.789684942602076,
+              "expected_score": 13.716751154484584,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.000394499977119267,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 16.789684942602076
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 13.716751154484584
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 8.515326728650518
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 6.3548286281198365
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 5.3325910262159795
+                }
+              ]
+            },
+            {
+              "type": "internal knowledge",
+              "query": "Скільки бонусів оператор може нарахувати як вибачення?",
+              "expected_document": "внутрішня-інструкція-оператора.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 12.481804532563832,
+              "expected_score": 12.481804532563832,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0002466000150889158,
+              "top_results": [
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 12.481804532563832
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 5.284583288088392
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 4.932722099585425
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 4.6304126179809595
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 4.300858274185761
+                }
+              ]
+            },
+            {
+              "type": "product filter",
+              "query": "Як повернути роутер до заводських налаштувань?",
+              "expected_document": "інструкція-роутер-альтаїр-ax3.md",
+              "filters": {
+                "product": "Альтаїр AX3"
+              },
+              "expected_position": 1,
+              "top_score": 13.86139186070083,
+              "expected_score": 13.86139186070083,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00018850003834813833,
+              "top_results": [
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 13.86139186070083
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 13.654721137242976
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 5.007329444638167
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 4.181743337266216
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 3.899672119692655
+                }
+              ]
+            },
+            {
+              "type": "long question",
+              "query": "Замовив годинник у пʼятницю о пʼятій вечора, коли його відправлять і чи буде доставка безкоштовною, якщо він коштує 2300?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 10.65566387877627,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0006064999615773559,
+              "top_results": [
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 10.65566387877627
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 8.343024873612158
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 8.243607189448307
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 8.175083360200732
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 7.854484383635413
+                }
+              ]
+            },
+            {
+              "type": "out of collection",
+              "query": "Чи можна оформити кредит на автомобіль?",
+              "expected_document": "",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 7.95179501874879,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0002741999924182892,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 7.95179501874879
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 7.058427460424072
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 5.329288990592319
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 4.126967302097217
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 4.0316386435134985
+                }
+              ]
+            },
+            {
+              "type": "late order",
+              "query": "Якщо оформити замовлення після 16:00 у робочий день, коли його передадуть перевізнику?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 14.087718570193259,
+              "expected_score": 14.087718570193259,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0003809999907389283,
+              "top_results": [
+                {
+                  "source": "правила-доставка.md",
+                  "score": 14.087718570193259
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 13.445970751167252
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 11.36558166634261
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 8.706504595030339
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 8.55702431774131
+                }
+              ]
+            },
+            {
+              "type": "warranty",
+              "query": "Скільки триває гарантія на товар?",
+              "expected_document": "гарантія-загальні-умови.md",
+              "filters": {},
+              "expected_position": 3,
+              "top_score": 5.347515978560642,
+              "expected_score": 4.211157929085156,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md",
+                "політика-конфіденційності.md"
+              ],
+              "elapsed_seconds": 0.00013689999468624592,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 5.347515978560642
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 4.932722099585425
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 4.211157929085156
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 4.198930797831649
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 4.197283767956836
+                }
+              ]
+            },
+            {
+              "type": "service directory",
+              "query": "Де знайти сервісний центр у Львові?",
+              "expected_document": "сервісні-центри.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 11.229098240375155,
+              "expected_score": 11.229098240375155,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0001354999840259552,
+              "top_results": [
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 11.229098240375155
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 8.79564282733973
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 5.060598010992771
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 4.819224944515438
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 4.4434609473198705
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chunk_size": 450,
+      "chunks": 139,
+      "methods": {
+        "semantic": {
+          "hit_at_1": 0.7142857142857143,
+          "hit_at_3": 1.0,
+          "queries": [
+            {
+              "type": "exact SKU",
+              "query": "OR-X2-BLK",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8337920308113098,
+              "expected_score": 0.8337920308113098,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.017744700075127184,
+              "top_results": [
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8337920308113098
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8230551481246948
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8172851204872131
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8142824172973633
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8103922605514526
+                }
+              ]
+            },
+            {
+              "type": "error code",
+              "query": "Що означає помилка E3?",
+              "expected_document": "інструкція-робот-пилосос-сіріус-r10.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8207689523696899,
+              "expected_score": 0.8207689523696899,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01961790001951158,
+              "top_results": [
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 0.8207689523696899
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 0.8192664384841919
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 0.8150185346603394
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 0.8139487504959106
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8046073913574219
+                }
+              ]
+            },
+            {
+              "type": "synonym",
+              "query": "Як отримати гроші назад за покупку?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8642044067382812,
+              "expected_score": 0.8642044067382812,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01688889996148646,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8642044067382812
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8509213924407959
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.8505839109420776
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.8493775725364685
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8388756513595581
+                }
+              ]
+            },
+            {
+              "type": "morphology",
+              "query": "Хочу повернути навушники належної якості",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8790206909179688,
+              "expected_score": 0.8790206909179688,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.02124159992672503,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8790206909179688
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8580487966537476
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8487222194671631
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8487130403518677
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8481053113937378
+                }
+              ]
+            },
+            {
+              "type": "paraphrase",
+              "query": "Годинник швидко сідає, як продовжити роботу без підзарядки?",
+              "expected_document": "інструкція-смарт-годинник-вега-s.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8501753807067871,
+              "expected_score": 0.8501753807067871,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.019462700001895428,
+              "top_results": [
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8501753807067871
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8485711216926575
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8462097644805908
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8338704109191895
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 0.8325474262237549
+                }
+              ]
+            },
+            {
+              "type": "cross-language",
+              "query": "How can I get a refund for my purchase?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8267198204994202,
+              "expected_score": 0.8267198204994202,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.018503500032238662,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 0.8267198204994202
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.8133140802383423
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 0.7980830669403076
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.797640323638916
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7974530458450317
+                }
+              ]
+            },
+            {
+              "type": "typo",
+              "query": "навушнки не заряджаютьсяя",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8552688956260681,
+              "expected_score": 0.8552688956260681,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01851279998663813,
+              "top_results": [
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8552688956260681
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8447270393371582
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8396141529083252
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 0.8329771757125854
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8295757174491882
+                }
+              ]
+            },
+            {
+              "type": "current vs archive",
+              "query": "Від якої суми доставка у відділення безкоштовна?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 0.8813694715499878,
+              "expected_score": 0.8807764053344727,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.018674799939617515,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.8813694715499878
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8807764053344727
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 0.85950767993927
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8553254008293152
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.8489706516265869
+                }
+              ]
+            },
+            {
+              "type": "internal knowledge",
+              "query": "Скільки бонусів оператор може нарахувати як вибачення?",
+              "expected_document": "внутрішня-інструкція-оператора.md",
+              "filters": {},
+              "expected_position": 3,
+              "top_score": 0.8530011177062988,
+              "expected_score": 0.8456687927246094,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "програма-лояльності-зірки.md"
+              ],
+              "elapsed_seconds": 0.018141900072805583,
+              "top_results": [
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 0.8530011177062988
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 0.8460689783096313
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8456687927246094
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8393149971961975
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 0.8392550945281982
+                }
+              ]
+            },
+            {
+              "type": "product filter",
+              "query": "Як повернути роутер до заводських налаштувань?",
+              "expected_document": "інструкція-роутер-альтаїр-ax3.md",
+              "filters": {
+                "product": "Альтаїр AX3"
+              },
+              "expected_position": 1,
+              "top_score": 0.8797084093093872,
+              "expected_score": 0.8797084093093872,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01865670003462583,
+              "top_results": [
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8797084093093872
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8503704071044922
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8360004425048828
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8350658416748047
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 0.8310946226119995
+                }
+              ]
+            },
+            {
+              "type": "long question",
+              "query": "Замовив годинник у пʼятницю о пʼятій вечора, коли його відправлять і чи буде доставка безкоштовною, якщо він коштує 2300?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 0.87107253074646,
+              "expected_score": 0.8567714691162109,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.022211899980902672,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.87107253074646
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8567714691162109
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8567228317260742
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8554643988609314
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 0.8537731170654297
+                }
+              ]
+            },
+            {
+              "type": "out of collection",
+              "query": "Чи можна оформити кредит на автомобіль?",
+              "expected_document": "",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 0.8027860522270203,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0177701999200508,
+              "top_results": [
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.8027860522270203
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7972007989883423
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 0.794840395450592
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7927259206771851
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 0.7923827767372131
+                }
+              ]
+            },
+            {
+              "type": "late order",
+              "query": "Якщо оформити замовлення після 16:00 у робочий день, коли його передадуть перевізнику?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 0.8932070732116699,
+              "expected_score": 0.8886443376541138,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.018989300006069243,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.8932070732116699
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 0.8886443376541138
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 0.8704310655593872
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 0.8695331811904907
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 0.8622345924377441
+                }
+              ]
+            },
+            {
+              "type": "warranty",
+              "query": "Скільки триває гарантія на товар?",
+              "expected_document": "гарантія-загальні-умови.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8861539363861084,
+              "expected_score": 0.8861539363861084,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.01607219991274178,
+              "top_results": [
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8861539363861084
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8820972442626953
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8776013851165771
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8596810698509216
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 0.8571344614028931
+                }
+              ]
+            },
+            {
+              "type": "service directory",
+              "query": "Де знайти сервісний центр у Львові?",
+              "expected_document": "сервісні-центри.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 0.8685390949249268,
+              "expected_score": 0.8685390949249268,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.017967100022360682,
+              "top_results": [
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8685390949249268
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8623635768890381
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8575038909912109
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8490986227989197
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 0.8486894369125366
+                }
+              ]
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_1": 0.5714285714285714,
+          "hit_at_3": 0.6428571428571429,
+          "queries": [
+            {
+              "type": "exact SKU",
+              "query": "OR-X2-BLK",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 4.77688662359984,
+              "expected_score": 4.77688662359984,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0001230000052601099,
+              "top_results": [
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 4.77688662359984
+                }
+              ]
+            },
+            {
+              "type": "error code",
+              "query": "Що означає помилка E3?",
+              "expected_document": "інструкція-робот-пилосос-сіріус-r10.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 5.875836829426797,
+              "expected_score": 5.875836829426797,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00018159998580813408,
+              "top_results": [
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 5.875836829426797
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 3.536656151422532
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 3.1595041624736093
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 2.6841645152854787
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 2.582175254493461
+                }
+              ]
+            },
+            {
+              "type": "synonym",
+              "query": "Як отримати гроші назад за покупку?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 6.378907322691512,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0002796000335365534,
+              "top_results": [
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 6.378907322691512
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 6.2920654288332045
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 6.208954340347383
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 4.792010657656556
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 3.9277238147276647
+                }
+              ]
+            },
+            {
+              "type": "morphology",
+              "query": "Хочу повернути навушники належної якості",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 12.70582667251848,
+              "expected_score": 12.70582667251848,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00013890000991523266,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 12.70582667251848
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 6.696169517842296
+                },
+                {
+                  "source": "правила-повернення.md",
+                  "score": 6.62617747742444
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 5.661496337802838
+                },
+                {
+                  "source": "інструкція-навушники-оріон-x2.md",
+                  "score": 3.7226720892360627
+                }
+              ]
+            },
+            {
+              "type": "paraphrase",
+              "query": "Годинник швидко сідає, як продовжити роботу без підзарядки?",
+              "expected_document": "інструкція-смарт-годинник-вега-s.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 8.22364996949049,
+              "expected_score": 8.22364996949049,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00015119998715817928,
+              "top_results": [
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 8.22364996949049
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 7.790357386009665
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 6.673848046588997
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 5.070435206535585
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 4.405811377041123
+                }
+              ]
+            },
+            {
+              "type": "cross-language",
+              "query": "How can I get a refund for my purchase?",
+              "expected_document": "правила-повернення.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": null,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00012999994214624166,
+              "top_results": []
+            },
+            {
+              "type": "typo",
+              "query": "навушнки не заряджаютьсяя",
+              "expected_document": "інструкція-навушники-оріон-x2.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 1.7758541429255572,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 8.849997539073229e-05,
+              "top_results": [
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 1.7758541429255572
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 1.6411066105755288
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 1.6172953438376199
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 1.6134166977034918
+                },
+                {
+                  "source": "правила-оплата.md",
+                  "score": 1.586512918424306
+                }
+              ]
+            },
+            {
+              "type": "current vs archive",
+              "query": "Від якої суми доставка у відділення безкоштовна?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 2,
+              "top_score": 16.725162018676244,
+              "expected_score": 11.73454440840938,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md"
+              ],
+              "elapsed_seconds": 0.00016739999409765005,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 16.725162018676244
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 11.73454440840938
+                },
+                {
+                  "source": "правила-доставка.md",
+                  "score": 9.453355679815363
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 8.45896302225658
+                },
+                {
+                  "source": "правила-доставка-2025.md",
+                  "score": 6.367101248795841
+                }
+              ]
+            },
+            {
+              "type": "internal knowledge",
+              "query": "Скільки бонусів оператор може нарахувати як вибачення?",
+              "expected_document": "внутрішня-інструкція-оператора.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 12.331571330172139,
+              "expected_score": 12.331571330172139,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00012990005780011415,
+              "top_results": [
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 12.331571330172139
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 5.15843750006386
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 4.93057348244032
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 4.616717572517416
+                },
+                {
+                  "source": "програма-лояльності-зірки.md",
+                  "score": 4.337164523743504
+                }
+              ]
+            },
+            {
+              "type": "product filter",
+              "query": "Як повернути роутер до заводських налаштувань?",
+              "expected_document": "інструкція-роутер-альтаїр-ax3.md",
+              "filters": {
+                "product": "Альтаїр AX3"
+              },
+              "expected_position": 1,
+              "top_score": 13.922081213025276,
+              "expected_score": 13.922081213025276,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00016449997201561928,
+              "top_results": [
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 13.922081213025276
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 11.079752525067814
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 5.004032838632211
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 4.160675524373792
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 3.901889987616553
+                }
+              ]
+            },
+            {
+              "type": "long question",
+              "query": "Замовив годинник у пʼятницю о пʼятій вечора, коли його відправлять і чи буде доставка безкоштовною, якщо він коштує 2300?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 8.735760565415205,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00033540010917931795,
+              "top_results": [
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 8.735760565415205
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 8.479839646951303
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 8.309219152073581
+                },
+                {
+                  "source": "внутрішня-інструкція-оператора.md",
+                  "score": 8.26138006418407
+                },
+                {
+                  "source": "інструкція-смарт-годинник-вега-s.md",
+                  "score": 8.259283864322
+                }
+              ]
+            },
+            {
+              "type": "out of collection",
+              "query": "Чи можна оформити кредит на автомобіль?",
+              "expected_document": "",
+              "filters": {},
+              "expected_position": null,
+              "top_score": 7.875662652850821,
+              "expected_score": null,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.0001406000228598714,
+              "top_results": [
+                {
+                  "source": "правила-повернення.md",
+                  "score": 7.875662652850821
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 6.950592834968705
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 5.207485824133641
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 4.2553718027606156
+                },
+                {
+                  "source": "faq-акаунт-і-замовлення.md",
+                  "score": 4.153505728166455
+                }
+              ]
+            },
+            {
+              "type": "late order",
+              "query": "Якщо оформити замовлення після 16:00 у робочий день, коли його передадуть перевізнику?",
+              "expected_document": "правила-доставка.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 14.219572957472593,
+              "expected_score": 14.219572957472593,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00027379998937249184,
+              "top_results": [
+                {
+                  "source": "правила-доставка.md",
+                  "score": 14.219572957472593
+                },
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 13.444124629008918
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 11.355120391505611
+                },
+                {
+                  "source": "правила-замовлення.md",
+                  "score": 8.564701227265324
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 8.50395508347298
+                }
+              ]
+            },
+            {
+              "type": "warranty",
+              "query": "Скільки триває гарантія на товар?",
+              "expected_document": "гарантія-загальні-умови.md",
+              "filters": {},
+              "expected_position": 4,
+              "top_score": 5.309854779798282,
+              "expected_score": 4.201823523241247,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [
+                "faq-доставка-і-відстеження.md",
+                "політика-конфіденційності.md",
+                "інструкція-роутер-альтаїр-ax3.md"
+              ],
+              "elapsed_seconds": 0.00014720007311552763,
+              "top_results": [
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 5.309854779798282
+                },
+                {
+                  "source": "політика-конфіденційності.md",
+                  "score": 4.93057348244032
+                },
+                {
+                  "source": "інструкція-роутер-альтаїр-ax3.md",
+                  "score": 4.2106052496101745
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 4.201823523241247
+                },
+                {
+                  "source": "інструкція-робот-пилосос-сіріус-r10.md",
+                  "score": 4.150710810099809
+                }
+              ]
+            },
+            {
+              "type": "service directory",
+              "query": "Де знайти сервісний центр у Львові?",
+              "expected_document": "сервісні-центри.md",
+              "filters": {},
+              "expected_position": 1,
+              "top_score": 11.221269479085237,
+              "expected_score": 11.221269479085237,
+              "configured_semantic_threshold": null,
+              "top_result_below_threshold": false,
+              "documents_ahead": [],
+              "elapsed_seconds": 0.00011779996566474438,
+              "top_results": [
+                {
+                  "source": "сервісні-центри.md",
+                  "score": 11.221269479085237
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 8.79763656037161
+                },
+                {
+                  "source": "гарантія-загальні-умови.md",
+                  "score": 5.379650676811322
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 4.795031392550323
+                },
+                {
+                  "source": "faq-доставка-і-відстеження.md",
+                  "score": 4.415060645812678
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
